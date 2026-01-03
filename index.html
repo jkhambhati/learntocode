@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interventional Cardiology Simulation Learning Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>🫀 CardioSim</h1>
+                <p>Interventional Cardiology Learning Platform</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#simulations" class="nav-link">Simulations</a></li>
+                <li><a href="#learn" class="nav-link">Learn</a></li>
+                <li><a href="#progress" class="nav-link">Progress</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <h2>Master Interventional Cardiology Through Simulation</h2>
+                <p>Interactive, simulation-based learning platform for aspiring interventional cardiologists</p>
+                <div class="stats">
+                    <div class="stat-card">
+                        <h3 id="completed-sims">0</h3>
+                        <p>Simulations Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="user-score">0%</h3>
+                        <p>Average Score</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="time-spent">0h</h3>
+                        <p>Time Spent Learning</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quick-start">
+                <h3>Quick Start Guide</h3>
+                <div class="steps">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <h4>Learn the Basics</h4>
+                        <p>Review fundamental concepts and anatomy</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <h4>Practice Simulations</h4>
+                        <p>Complete interactive procedure simulations</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <h4>Test Your Knowledge</h4>
+                        <p>Take quizzes and assessments</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulations Section -->
+        <section id="simulations" class="section">
+            <h2>Interactive Simulations</h2>
+            <p class="section-desc">Practice interventional cardiology procedures in a risk-free environment</p>
+
+            <div class="simulation-grid">
+                <div class="sim-card" data-sim="angioplasty">
+                    <div class="sim-icon">🩺</div>
+                    <h3>Coronary Angioplasty</h3>
+                    <p>Learn balloon angioplasty technique for coronary artery stenosis</p>
+                    <div class="sim-meta">
+                        <span class="difficulty medium">Intermediate</span>
+                        <span class="duration">15 min</span>
+                    </div>
+                    <button class="btn-primary" onclick="startSimulation('angioplasty')">Start Simulation</button>
+                </div>
+
+                <div class="sim-card" data-sim="stent">
+                    <div class="sim-icon">⚕️</div>
+                    <h3>Stent Placement</h3>
+                    <p>Master the art of deploying coronary stents</p>
+                    <div class="sim-meta">
+                        <span class="difficulty hard">Advanced</span>
+                        <span class="duration">20 min</span>
+                    </div>
+                    <button class="btn-primary" onclick="startSimulation('stent')">Start Simulation</button>
+                </div>
+
+                <div class="sim-card" data-sim="catheter">
+                    <div class="sim-icon">💉</div>
+                    <h3>Catheter Navigation</h3>
+                    <p>Practice guiding catheters through the vascular system</p>
+                    <div class="sim-meta">
+                        <span class="difficulty easy">Beginner</span>
+                        <span class="duration">10 min</span>
+                    </div>
+                    <button class="btn-primary" onclick="startSimulation('catheter')">Start Simulation</button>
+                </div>
+
+                <div class="sim-card" data-sim="diagnostic">
+                    <div class="sim-icon">🔬</div>
+                    <h3>Diagnostic Angiography</h3>
+                    <p>Learn to perform and interpret coronary angiography</p>
+                    <div class="sim-meta">
+                        <span class="difficulty medium">Intermediate</span>
+                        <span class="duration">12 min</span>
+                    </div>
+                    <button class="btn-primary" onclick="startSimulation('diagnostic')">Start Simulation</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learn Section -->
+        <section id="learn" class="section">
+            <h2>Educational Resources</h2>
+            <p class="section-desc">Comprehensive guides and educational materials</p>
+
+            <div class="resource-tabs">
+                <button class="tab-btn active" onclick="showTab('anatomy')">Anatomy</button>
+                <button class="tab-btn" onclick="showTab('procedures')">Procedures</button>
+                <button class="tab-btn" onclick="showTab('complications')">Complications</button>
+                <button class="tab-btn" onclick="showTab('equipment')">Equipment</button>
+            </div>
+
+            <div class="tab-content active" id="anatomy">
+                <h3>Coronary Anatomy</h3>
+                <div class="content-grid">
+                    <div class="content-card">
+                        <h4>Left Coronary System</h4>
+                        <ul>
+                            <li><strong>Left Main (LM):</strong> Origin from left coronary sinus</li>
+                            <li><strong>LAD:</strong> Left Anterior Descending - supplies anterior wall</li>
+                            <li><strong>Diagonal Branches:</strong> Supply lateral wall</li>
+                            <li><strong>LCx:</strong> Left Circumflex - supplies lateral and posterior walls</li>
+                            <li><strong>Obtuse Marginal:</strong> Branches from LCx</li>
+                        </ul>
+                    </div>
+                    <div class="content-card">
+                        <h4>Right Coronary System</h4>
+                        <ul>
+                            <li><strong>RCA:</strong> Right Coronary Artery - origin from right sinus</li>
+                            <li><strong>Acute Marginal:</strong> Supplies right ventricle</li>
+                            <li><strong>PDA:</strong> Posterior Descending Artery</li>
+                            <li><strong>PLV:</strong> Posterior Left Ventricular branches</li>
+                            <li><strong>Dominance:</strong> Determined by PDA origin</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="procedures">
+                <h3>Common Procedures</h3>
+                <div class="procedure-list">
+                    <div class="procedure-item">
+                        <h4>Percutaneous Coronary Intervention (PCI)</h4>
+                        <p><strong>Indications:</strong> Acute coronary syndrome, stable angina with significant stenosis</p>
+                        <p><strong>Steps:</strong></p>
+                        <ol>
+                            <li>Arterial access (radial or femoral)</li>
+                            <li>Guide catheter placement</li>
+                            <li>Guidewire crossing of lesion</li>
+                            <li>Balloon angioplasty</li>
+                            <li>Stent deployment</li>
+                            <li>Post-dilation if needed</li>
+                        </ol>
+                    </div>
+                    <div class="procedure-item">
+                        <h4>Coronary Angiography</h4>
+                        <p><strong>Purpose:</strong> Diagnostic visualization of coronary arteries</p>
+                        <p><strong>Standard Views:</strong></p>
+                        <ul>
+                            <li>RAO (Right Anterior Oblique) - 30°</li>
+                            <li>LAO (Left Anterior Oblique) - 45-60°</li>
+                            <li>Cranial and Caudal angulations</li>
+                            <li>AP (Anteroposterior) view</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="complications">
+                <h3>Complications & Management</h3>
+                <div class="content-card">
+                    <h4>Common Complications</h4>
+                    <ul>
+                        <li><strong>Coronary Dissection:</strong> Manage with stenting, may need covered stent</li>
+                        <li><strong>Perforation:</strong> Prolonged balloon inflation, covered stent, consider surgery</li>
+                        <li><strong>No-Reflow:</strong> Adenosine, verapamil, nitroprusside administration</li>
+                        <li><strong>Access Site Bleeding:</strong> Manual compression, closure device</li>
+                        <li><strong>Contrast Nephropathy:</strong> Hydration, minimize contrast volume</li>
+                        <li><strong>Stroke:</strong> Rare but serious - immediate neurology consult</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="tab-content" id="equipment">
+                <h3>Equipment & Tools</h3>
+                <div class="content-grid">
+                    <div class="content-card">
+                        <h4>Guide Catheters</h4>
+                        <ul>
+                            <li>Judkins Left (JL 3.5, 4, 5)</li>
+                            <li>Judkins Right (JR 4)</li>
+                            <li>Extra Backup (EBU, XB)</li>
+                            <li>Amplatz (AL, AR)</li>
+                        </ul>
+                    </div>
+                    <div class="content-card">
+                        <h4>Guidewires</h4>
+                        <ul>
+                            <li>Workhorse: BMW, Runthrough</li>
+                            <li>Polymer Jacket: Pilot, Fielder</li>
+                            <li>Hydrophilic: Whisper, Sion</li>
+                            <li>Support: Grand Slam, Wiggle</li>
+                        </ul>
+                    </div>
+                    <div class="content-card">
+                        <h4>Balloons</h4>
+                        <ul>
+                            <li>Compliant (for pre-dilation)</li>
+                            <li>Non-compliant (for post-dilation)</li>
+                            <li>Cutting balloon (for calcified lesions)</li>
+                            <li>Scoring balloon (plaque modification)</li>
+                        </ul>
+                    </div>
+                    <div class="content-card">
+                        <h4>Stents</h4>
+                        <ul>
+                            <li>Drug-Eluting Stents (DES) - first choice</li>
+                            <li>Bare Metal Stents (BMS) - limited use</li>
+                            <li>Bioabsorbable scaffolds</li>
+                            <li>Covered stents (for perforations)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progress Section -->
+        <section id="progress" class="section">
+            <h2>Your Progress</h2>
+            <p class="section-desc">Track your learning journey and achievements</p>
+
+            <div class="progress-container">
+                <div class="achievement-grid">
+                    <div class="achievement locked" data-achievement="first-sim">
+                        <div class="badge">🎯</div>
+                        <h4>First Steps</h4>
+                        <p>Complete your first simulation</p>
+                    </div>
+                    <div class="achievement locked" data-achievement="perfect-score">
+                        <div class="badge">⭐</div>
+                        <h4>Perfect Score</h4>
+                        <p>Achieve 100% on any simulation</p>
+                    </div>
+                    <div class="achievement locked" data-achievement="all-sims">
+                        <div class="badge">🏆</div>
+                        <h4>Master Learner</h4>
+                        <p>Complete all simulations</p>
+                    </div>
+                    <div class="achievement locked" data-achievement="speed-runner">
+                        <div class="badge">⚡</div>
+                        <h4>Speed Runner</h4>
+                        <p>Complete a simulation in record time</p>
+                    </div>
+                </div>
+
+                <div class="simulation-history">
+                    <h3>Recent Activity</h3>
+                    <div id="activity-list">
+                        <p class="no-activity">No activity yet. Start a simulation to begin!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulation Modal -->
+        <div id="simulation-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal" onclick="closeSimulation()">&times;</span>
+                <div id="simulation-container"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CardioSim - Interventional Cardiology Learning Platform</p>
+        <p>For educational purposes only. Not a substitute for clinical training.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
